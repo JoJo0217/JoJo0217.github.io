@@ -139,7 +139,10 @@ window.siteContent = {
       venue: "Advances in Neural Information Processing Systems (NeurIPS), 2026",
       year: "2026",
       selected: false,
-      links: [],
+      links: [
+        { label: "paper", url: "https://arxiv.org/abs/2611.08177" },
+        { label: "code", url: "https://github.com/ahn-ml/babytheorist" },
+      ],
     },
     {
       title:

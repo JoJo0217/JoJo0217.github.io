@@ -39,7 +39,8 @@ async function main() {
       assert.match(titles[1], /^BabyTheorist:/);
       assert.match(titles[2], /^Loopholing Discrete Diffusion:/);
       const baby = page.locator(".publication").filter({ hasText: "BabyTheorist" });
-      assert.equal(await baby.locator("a").count(), 0);
+      assert.equal(await baby.getByRole("link", { name: "paper", exact: true }).getAttribute("href"), "https://arxiv.org/abs/2611.08177");
+      assert.equal(await baby.getByRole("link", { name: "code", exact: true }).getAttribute("href"), "https://github.com/ahn-ml/babytheorist");
       assert.equal(await baby.locator(".authors .me").textContent(), "Mingyu Jo");
     }
     assert.deepEqual(errors, []);
