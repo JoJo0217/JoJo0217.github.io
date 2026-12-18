@@ -32,7 +32,7 @@ window.siteContent = {
       { value: "4.40/4.5", label: "total GPA" },
       { value: "TOEIC 850", label: "English" },
     ],
-    footer: "Last update: Oct.2026",
+    footer: "Last update: Dec.2026",
     visual: "assets/files/research-map.png",
   },
 
@@ -59,6 +59,10 @@ window.siteContent = {
   ],
 
   news: [
+    {
+      date: "Dec 2026",
+      text: "Our paper Recursive Reasoning as Amortizing the Other Half of EM was accepted to ICLR 2027!",
+    },
     {
       date: "Sep 2026",
       lead: "Two papers",
@@ -116,6 +120,15 @@ window.siteContent = {
   ],
 
   publications: [
+    {
+      title: "Recursive Reasoning as Amortizing the Other Half of EM",
+      authors: "Gyubin Lee*, Mingyu Jo*, Junyeob Baek, Sungjin Ahn",
+      contributionNote: "* Equal contribution",
+      venue: "International Conference on Learning Representations (ICLR), 2027",
+      year: "2027",
+      selected: true,
+      links: [],
+    },
     {
       title: "Generative Recursive Reasoning",
       authors:
