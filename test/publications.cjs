@@ -17,6 +17,7 @@ async function main() {
       assert.match(await page.locator(".news-item").nth(1).innerText(), /Two papers\u2014GRAM and BabyTheorist\u2014were accepted to NeurIPS 2026!/);
       assert.equal(await page.locator(".news-item strong").textContent(), "Two papers");
       assert.equal(await page.locator(".news-list").getByRole("link", { name: "GRAM", exact: true }).getAttribute("href"), "https://arxiv.org/abs/2605.19376");
+      assert.equal(await page.locator(".news-list").getByRole("link", { name: "BabyTheorist", exact: true }).getAttribute("href"), "https://arxiv.org/abs/2611.08177");
       assert.equal(await page.locator(".news-list").getByRole("link", { name: "Loopholing Discrete Diffusion", exact: true }).getAttribute("href"), "https://arxiv.org/abs/2510.19304");
       assert.equal(await page.locator(".publication").count(), 3);
       assert.equal(await page.locator(".publication").filter({ hasText: "BabyTheorist" }).count(), 0);

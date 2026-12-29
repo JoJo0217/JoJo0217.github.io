@@ -66,12 +66,13 @@ window.siteContent = {
     {
       date: "Sep 2026",
       lead: "Two papers",
-      textBefore: "\u2014",
-      link: {
-        label: "GRAM",
-        url: "https://arxiv.org/abs/2605.19376",
-      },
-      textAfter: " and BabyTheorist\u2014were accepted to NeurIPS 2026!",
+      text: [
+        "\u2014",
+        { label: "GRAM", url: "https://arxiv.org/abs/2605.19376" },
+        " and ",
+        { label: "BabyTheorist", url: "https://arxiv.org/abs/2611.08177" },
+        "\u2014were accepted to NeurIPS 2026!",
+      ],
     },
     {
       date: "May 2026",

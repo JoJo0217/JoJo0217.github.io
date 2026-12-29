@@ -81,7 +81,7 @@ function renderNews(target, items) {
       row.appendChild(anchor);
       row.append(item.textAfter || "");
     } else {
-      row.append(item.text);
+      appendRichText(row, item.text);
     }
     target.appendChild(row);
   });
