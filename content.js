@@ -18,6 +18,7 @@ window.siteContent = {
         url: "https://scholar.google.com/citations?user=TgVXif0AAAAJ&hl=en",
       },
       { label: "LinkedIn", url: "https://www.linkedin.com/in/pyross" },
+      { label: "X", url: "https://x.com/MingyuJo_" },
       { label: "CV", url: "assets/files/Mingyu_Jo_CV.pdf" },
     ],
     focus: [
